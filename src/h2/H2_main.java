@@ -12,16 +12,14 @@ public class H2_main {
             x = false;
         }
         
-        // y ist true, wenn input 11 oder 1 ist
+        
         if (input == 11 || input == 1) {
             y = true;
         } else {
             y = false;
         }
         
-        // E1: x ist wahr/true
-        // E2: y ist wahr/true
-        // E3: x und y sind unterschiedlich
+    
 
         boolean E1 = x;
         boolean E2 = y;
@@ -43,7 +41,6 @@ public class H2_main {
             c = true;
         }
 
-        // Ausgabe zur Kontrolle
         System.out.println("input = " + input);
         System.out.println("x = " + x);
         System.out.println("y = " + y);
